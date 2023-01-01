@@ -1,0 +1,27 @@
+{
+  "name": "@michelangelo/rpc",
+  "license": "Apache-2.0",
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "vite build",
+    "test": "cd ../../ && yarn test:rpc"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "6.2.0"
+  },
+  "dependencies": {
+    "@connectrpc/connect": "^2.0.2",
+    "@connectrpc/connect-web": "^2.0.2",
+    "@michelangelo-ai/core": "*"
+  },
+  "exports": {
+    ".": {
+      "default": "./index.ts"
+    }
+  },
+  "imports": {
+    "#rpc/*": "./"
+  }
+}
